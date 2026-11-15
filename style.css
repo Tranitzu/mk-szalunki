@@ -178,6 +178,21 @@ a.fl-btn:hover {
   color: var(--fl-bg);
 }
 
+/* NOWOŚĆ: Przezroczysty przycisk (Glassmorphism) tylko dla trojnog.html */
+a.fl-btn--glass {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+a.fl-btn--glass:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
 a.fl-btn-ghost {
   position: relative;
   display: inline-flex;
@@ -588,16 +603,22 @@ a.fl-btn-ghost:hover::before {
   z-index: -1;
 }
 
+/* ZMIANA: Wyśrodkowanie zawartości siatki (przydatne na index.html) */
 .fl-hero__grid {
   display: grid;
   gap: var(--fl-gap);
   align-items: stretch;
+  text-align: center;
+  justify-content: center;
 }
 
+/* ZMIANA: Wyśrodkowanie samej zawartości (nagłówka i CTA) */
 .fl-hero__content {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
+  text-align: center;
 }
 
 .fl-hero__content .fl-label {
@@ -624,11 +645,14 @@ a.fl-btn-ghost:hover::before {
   display: none;
 }
 
+/* ZMIANA: Wyśrodkowanie przycisku CTA */
 .fl-hero__actions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 32px;
+  justify-content: center;
+  width: 100%;
 }
 
 @media (min-width: 64em) {
