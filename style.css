@@ -231,7 +231,7 @@ a.fl-btn-ghost:hover::before {
 
 .fl-grid {
   display: grid;
-  gap: 1px;
+  gap: 50px;
   margin-top: 40px;
   align-items: stretch;
 }
